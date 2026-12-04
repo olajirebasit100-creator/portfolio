@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import Arrow from './Arrow.jsx'
+import './ContactSection.css'
 
 function ContactSection({ contact, socialLinks }) {
   const [copied, setCopied] = useState(false)
@@ -21,7 +22,7 @@ function ContactSection({ contact, socialLinks }) {
         </div>
         <a className="whatsapp-button" href={contact.whatsapp} target="_blank" rel="noreferrer">
           <img src="/whatsapp.png" alt="" aria-hidden="true" />
-          Message me on WhatsApp <Arrow />
+          Message
         </a>
       </div>
       <footer>

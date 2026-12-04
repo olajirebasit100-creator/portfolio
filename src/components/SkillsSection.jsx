@@ -1,3 +1,5 @@
+import './SkillsSection.css'
+
 function SkillsSection({ skills }) {
   return (
     <section id="skills" className="skills section-pad" aria-labelledby="skills-title">

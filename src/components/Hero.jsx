@@ -1,4 +1,5 @@
 import Arrow from './Arrow.jsx'
+import './Hero.css'
 
 function Hero() {
   return (

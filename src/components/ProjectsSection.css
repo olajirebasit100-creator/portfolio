@@ -1,0 +1,48 @@
+/* Projects section */
+.projects {
+  padding-top: 120px;
+  padding-bottom: 140px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 64px;
+}
+
+.section-heading h2,
+.about h2,
+.skills h2 {
+  margin: 0;
+  font-size: clamp(44px, 6vw, 76px);
+  line-height: 0.98;
+  letter-spacing: -0.065em;
+}
+
+@media (max-width: 820px) {
+  .projects {
+    padding-top: 80px;
+    padding-bottom: 90px;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .section-heading h2 {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 560px) {
+  .section-heading h2,
+  .about h2,
+  .skills h2 {
+    font-size: 43px;
+  }
+
+  .projects {
+    padding-bottom: 72px;
+  }
+}

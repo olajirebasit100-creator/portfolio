@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import Arrow from './Arrow.jsx'
+import './Header.css'
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false)

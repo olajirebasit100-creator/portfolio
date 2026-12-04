@@ -1,3 +1,4 @@
+import './ProjectsSection.css'
 import ProjectShowcase from '../ProjectShowcase.jsx'
 
 function ProjectsSection({ projects }) {

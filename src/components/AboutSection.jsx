@@ -1,3 +1,4 @@
+import './AboutSection.css'
 import Arrow from './Arrow.jsx'
 
 function AboutSection() {
