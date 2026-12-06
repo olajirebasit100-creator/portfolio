@@ -21,7 +21,7 @@ function ContactSection({ contact, socialLinks }) {
           <button className="copy-button" type="button" onClick={copyEmail}>{copied ? 'Copied!' : 'Copy email'}</button>
         </div>
         <a className="whatsapp-button" href={contact.whatsapp} target="_blank" rel="noreferrer">
-          <img src="/whatsapp.png" alt="" aria-hidden="true" />
+          <img src={`${import.meta.env.BASE_URL}whatsapp.png`} alt="" aria-hidden="true" />
           Message
         </a>
       </div>

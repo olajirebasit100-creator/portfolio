@@ -1,3 +1,5 @@
+const publicAsset = (path) => `${import.meta.env.BASE_URL}${path}`
+
 export const projects = [
   {
     number: '01',
@@ -9,9 +11,9 @@ export const projects = [
     focus: 'Vehicle status, trip planning, and fleet activity in one workspace.',
     technologies: ['React', 'JavaScript', 'CSS', 'Leaflet', 'OpenStreetMap'],
     screenshots: [
-      '/images/fleet-overview.png',
-      '/images/vehicles-page.png',
-      '/images/trips-page.png',
+      publicAsset('images/fleet-overview.png'),
+      publicAsset('images/vehicles-page.png'),
+      publicAsset('images/trips-page.png'),
     ],
     live: null,
     source: null,
@@ -26,9 +28,9 @@ export const projects = [
     focus: 'Product discovery and tools for managing marketplace listings.',
     technologies: ['JavaScript', 'HTML', 'CSS'],
     screenshots: [
-      '/images/trade-home.png',
-      '/images/product-listing.png',
-      '/images/watchlist-page.png',
+      publicAsset('images/trade-home.png'),
+      publicAsset('images/product-listing.png'),
+      publicAsset('images/watchlist-page.png'),
     ],
     live: 'https://olajirebasit100-creator.github.io/TradeSquare/',
     source: 'https://github.com/olajirebasit100-creator/TradeSquare',
@@ -47,12 +49,12 @@ export const socialLinks = [
   {
     name: 'LinkedIn',
     href: 'https://www.linkedin.com/in/basit-olajire-4544b4435/',
-    icon: '/linkedin.png',
+    icon: publicAsset('linkedin.png'),
   },
   {
     name: 'TikTok',
     href: 'https://tiktok.com/@d_lights_dev',
-    icon: '/tiktok.png',
+    icon: publicAsset('tiktok.png'),
   },
   {
     name: 'GitHub',

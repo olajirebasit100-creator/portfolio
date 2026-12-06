@@ -22,7 +22,7 @@ function Hero() {
           </div>
 
           <div className="hero-portrait" aria-label="Portrait of Olajire Basit">
-            <img src="/Basit.PNG" alt="Olajire Basit" />
+            <img src={`${import.meta.env.BASE_URL}Basit.PNG`} alt="Olajire Basit" />
           </div>
 
           <div className="hero-detail hero-detail-right">

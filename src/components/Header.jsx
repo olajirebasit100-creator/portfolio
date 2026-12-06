@@ -9,7 +9,7 @@ function Header() {
   return (
     <header className="nav-wrap">
       <a className="wordmark" href="#top" aria-label="dLightsDev home">
-        <img className="wordmark-mark" src="/light-logo.png" alt="dLightsDev" />
+        <img className="wordmark-mark" src={`${import.meta.env.BASE_URL}light-logo.png`} alt="dLightsDev" />
         <span>dLightsDev</span>
       </a>
 
